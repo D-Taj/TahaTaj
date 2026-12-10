@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نمونه کارهای طاها تاج</title>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+  <!-- هدر بالای صفحه / Header -->
+  <header class="portfolio-header">
+    <h1 id="pageHeading"></h1>
+    <div class="header-actions">
+      <button id="langBtn" class="lang-btn" type="button">English</button>
+      <a href="index.html" class="back-home" id="backHome"></a>
+    </div>
+  </header>
+
+  <!-- فیلتر دسته‌بندی‌ها / Filters -->
+  <nav class="filter-box">
+    <button class="filter-btn active" data-filter="all"></button>
+    <button class="filter-btn" data-filter="android"></button>
+    <button class="filter-btn" data-filter="robotics"></button>
+    <button class="filter-btn" data-filter="programming"></button>
+    <button class="filter-btn" data-filter="web"></button>
+    <button class="filter-btn" data-filter="3d"></button>
+    <button class="filter-btn" data-filter="other"></button>
+  </nav>
+
+  <!--
+    راهنما / Guide:
+    data-youtube  : لینک کامل یوتیوب یا فقط آی‌دی ویدیو (اختیاری)
+                    Full YouTube link or just the video ID (optional)
+    data-image-src: عکس پروژه / project image
+    data-title-fa / data-title-en, data-sub-*, data-desc-*: متن‌های دو زبانه
+    اگر لینک یوتیوب گذاشته نشه خودکار دکمه ها برداشته میشه 
+  -->
+  <main class="portfolio-container">
+
+    <!-- ۱) رباتیک -->
+    <div class="project-card"
+         data-category="android"
+         data-title-fa="موزیک پلیر اندروید"
+         data-title-en="Music Player Android App"
+         data-sub-fa="ساخته شده با زبان کاتلین"
+         data-sub-en="Built with the Kotlin language"
+         data-desc-fa="نام برنامه: (Melody Land)، یک اپلیکیشن پخش موسیقی اندروید که با استفاده از Kotlin و Jetpack Compose ساخته شده است. تمرکز: توسعه اندروید - پخش موسیقی - رابط کاربری/تجربه کاربری (UI/UX). این پروژه در حال حاضر در دست توسعه است؛ برای کسب اطلاعات بیشتر و دانلود برنامه می‌توانید به گیت‌هاب (GitHub) مراجعه کنید."
+         data-desc-en="Application name : (Melody Land) , An Android music player application built with Kotlin and Jetpack Compose.Focus: Android Development - Music Playback - UI/UX .  This project is currently under development; you can visit GitHub for more information and to download the application."
+         data-image-src="assets/work/project-16.webp"
+         data-youtube="#"
+         data-link="https://github.com/taha8809/MelodyLand">
+      <div class="card-thumb">
+        <img src="assets/work/project-16.webp" alt="image app">
+        <span class="category-badge"></span>
+      </div>
+      <div class="card-info">
+        <h3></h3>
+        <p></p>
+      </div>
+    </div>
+
+
+  <!-- پاپ‌آپ جزئیات پروژه / Project modal -->
+  <div id="projectModal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+
+      <div class="modal-media-bar">
+        <button id="toggleMediaBtn" class="media-toggle-btn" type="button"></button>
+      </div>
+
+      <div id="modalMediaContainer" class="modal-media"></div>
+
+      <div class="modal-body">
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+        <div class="modal-actions">
+          <a id="modalLink" href="#" target="_blank" rel="noopener" class="modal-link-btn"></a>
+          <!-- دکمه لینک مستقیم یوتیوب (اگر ویدیو پخش نشد) -->
+          <a id="youtubeFallback" href="#" target="_blank" rel="noopener" class="modal-link-btn secondary hidden"></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="portfolio.js"></script>
+</body>
+</html>
